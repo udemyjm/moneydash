@@ -87,6 +87,15 @@
    "name": "Take-Two Interactive",
    "qty": 0.041497,
    "symbol": "NASDAQ:TTWO"
+  },
+  {
+   "buy": 165,
+   "ccy": "USD",
+   "id": "27q7ooy",
+   "manual": null,
+   "name": "NVIDIA",
+   "qty": 0.30303,
+   "symbol": "NASDAQ:NVDA"
   }
  ],
  "refresh": 60,
